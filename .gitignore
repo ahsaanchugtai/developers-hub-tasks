@@ -1,7 +1,5 @@
 # Virtual env
 .venv/
-task_3/
-
 # ML models
 *.pt
 *.bin
