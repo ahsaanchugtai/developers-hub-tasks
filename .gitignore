@@ -1,0 +1,16 @@
+# Virtual env
+.venv/
+task_3/
+
+# ML models
+*.pt
+*.bin
+*.safetensors
+*.joblib
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Mac
+.DS_Store

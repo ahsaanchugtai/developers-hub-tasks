@@ -1,0 +1,16 @@
+# Mental Health Support Chatbot Requirements
+
+# Core ML libraries
+torch>=2.0.0
+transformers>=4.21.0
+datasets>=2.0.0
+accelerate>=0.20.0
+
+# Interface
+streamlit>=1.25.0
+
+# Optional: for better tokenization
+sentencepiece>=0.1.99
+
+# Development
+python-dotenv>=1.0.0
